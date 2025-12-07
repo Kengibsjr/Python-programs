@@ -1,0 +1,21 @@
+def compound_interest(principal, rate, time):
+    """
+    Calculate compound interest (basic structure).
+    
+    Parameters:
+    principal: Initial investment amount
+    rate: Annual interest rate (as percentage)
+    time: Time in years
+    
+    Returns:
+    Placeholder return
+    """
+    print(f"Principal: ${principal}")
+    print(f"Annual Rate: {rate}%")
+    print(f"Time: {time} years")
+    return None
+
+# Test
+print("Stage 1 Test:")
+result = compound_interest(1000, 5, 3)
+print(f"Return: {result}\n")
